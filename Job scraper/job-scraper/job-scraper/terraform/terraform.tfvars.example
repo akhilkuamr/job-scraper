@@ -1,0 +1,18 @@
+# terraform/terraform.tfvars.example
+# Copy this to terraform.tfvars and fill in your values
+# Never commit terraform.tfvars to git!
+
+alert_email        = "akhilkumar998@gmail.com"
+from_email         = "akhilkumar998@gmail.com"
+alert_phone_number = "+19409997989"
+twilio_account_sid = "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+twilio_auth_token  = "your_twilio_auth_token"
+twilio_from_number = "+12025551234"
+linkedin_email     = "akhilkumar998@gmail.com"
+linkedin_password  = "your_linkedin_password"
+aws_region         = "us-east-1"
+
+# Optional overrides
+# schedule_expression = "rate(1 hour)"
+# dynamodb_table_name = "job-scraper-seen"
+# chromium_layer_arn  = "arn:aws:lambda:us-east-1:764866452798:layer:chrome-aws-lambda:45"
